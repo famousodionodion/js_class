@@ -1,0 +1,317 @@
+ .first-container{
+  background-color: rgba(196, 231, 245, 0.466);
+  display: flex;
+  gap: 150px;
+  height: 300px;
+ }
+ .house-image{
+  height: 300px;
+  margin-left: 200px;
+ }
+ .first-left{
+  padding-left: 150px;
+}
+.about-us{
+  background-color: rgb(1, 1, 34);
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 10px;
+  width: 120px;
+
+}
+.welcome-text{
+  color: rgb(75, 74, 74);
+  font-size: 11px;
+  margin-bottom: 0px;
+  margin-top: 40px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ .header1{
+  margin-top: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+ }
+.first-text{
+  font-family: Verdana;
+  font-size: 11px;
+   color: rgb(75, 74, 74);
+}
+.second-container{
+  display: flex;
+  justify-content: space-between;
+  height: 150px;
+  /* background-color: blueviolet; */
+}
+.besnik{
+  font-weight: bold;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-top: 50px;
+  margin-left: 100px;
+  margin-bottom: 0px;
+}
+.more{
+  margin-top: 8px;
+  margin-left: 100px;
+  font-size: small;
+  color:  rgb(75, 74, 74);
+}
+.stars{
+  margin-top: 50px;
+  margin-bottom: 0px;
+  margin-right: 100px;
+  margin-left: 150px;
+
+}
+.rating{
+  margin-top: 8px;
+  margin-right: 150px;
+  font-size: small;
+  margin-left: 100px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color:  rgb(75, 74, 74);
+}
+.logo{
+  width: 75px;
+  color: rgb(31, 28, 28);
+  opacity: 0.5;
+  
+}
+.third-container{
+  display: flex;
+  justify-content: space-between;
+  margin-left: 100px;
+  margin-right: 150px;
+}
+.section{
+  text-align: center;
+  height: 100px;
+}
+.section > p {
+  font-size: 14px;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color:  rgb(75, 74, 74);
+}
+.fifth-container{
+  
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  
+}
+.buyer{
+  width: 100px;
+}
+.buyer > img {
+  width: 85px;
+  margin-bottom: 0;
+
+}
+.buyer > p {
+ font-size: 12px;
+ color: rgb(7, 32, 99);
+ margin-left: 15px;
+ margin-top: 0;
+ margin-bottom: 0;
+ font-weight: bold;
+}
+.buyer > h4{
+  margin-bottom: 5px;
+  margin-top: 0px;
+}
+.seller{
+  width: 100px;
+}
+.seller > img {   
+   width: 130px;
+   margin-bottom: 0px;
+}
+.seller > h4 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  margin-right: 0;
+
+}
+.seller > p {
+ margin-top: 5px;
+ font-size: 12px;
+ color: rgb(7, 32, 99);
+ margin-left: 15px;
+ margin-top: 0;
+ margin-bottom: 0;
+ font-weight: bold;
+}
+.renter > img {
+  width: 100px;
+ 
+}
+.renter > h4 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.renter > p{
+  margin-bottom: 250px;
+  margin-top: 0;
+  margin-top: 0;
+  font-size: 12px;
+  color: rgb(7, 32, 99);
+  margin-left: 15px;
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+.renter{
+  margin-bottom: 65px;
+}
+.full{
+  margin-left: 540px
+}
+.full > button {
+ background-color: rgb(2, 2, 22);
+ color: white;
+ width: 150px;
+ padding: 15px;
+ font-size: 10px;
+ border: none;
+ border-radius: 8px;
+ font-weight: bold;
+}
+.text-need-to-known{
+ display: flex;
+ justify-content: space-between;
+ margin-bottom: 25px;
+}
+.sixth-container{
+  margin-top: 50px;
+  background-color: rgba(182, 193, 218, 0.123);
+  height: 550px;
+
+}
+
+.everything-text{
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 0;
+  color:  rgb(75, 74, 74);
+}
+.featured-text{
+  margin-bottom: 8px;
+}
+.view-text{
+   margin-top: 50px;
+   color: rgb(6, 85, 65);
+   font-size: 14px;
+   font-weight: bold;
+}
+.buy-house{
+  display: flex;
+  justify-content: space-between;
+}
+.house-photo{
+  width: 380px;
+}
+.deltalis{
+  display: flex;
+  gap: 10px;
+  margin-left: 30px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.price{
+  margin-left: 30px;
+  margin-bottom: 8px;
+}
+.location{
+  margin-left: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  color:  rgb(75, 74, 74);
+  margin-top: 0;
+}
+.deltalis2{
+  display: flex;
+  gap: 10px;
+  margin-left: 30px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.seventh-container{
+  display: flex;
+  gap: 100px;
+  margin-top: 50px;
+}
+.find{
+ font-size: 14px;
+ font-weight: bold;
+ color:  rgb(75, 74, 74);
+ line-height: 2;
+}
+.eight-container{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 25px;
+}
+.market{
+  margin-bottom: 3px;
+  font-size: 40px;
+}
+.remark{
+  margin-top: 0;
+  font-size: 12px;
+  color: rgb(75, 74, 74);
+  font-weight: bold;
+}
+.ninth-container{
+  display: flex;
+  gap: 350px;
+  width: 100%;
+  height: 370px;
+  background-color: rgb(4, 4, 32);
+  margin-top: 50px;
+  border-radius: 20px;
+}
+.know1{
+  margin-left: 100px;
+  margin-bottom: 100px;
+  padding-top: 65px;
+  color: white;
+}
+.know1 > p {
+ font-size: 12px;
+ font-weight: bold;
+ color: wheat;
+}
+.know1 > h3 {
+  font-size: 25px;
+}
+.know1 > button {
+  padding: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+}
+.phone{
+ margin-bottom: 35px;
+
+}
+.tenth-container{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 45px;
+
+}
+.content {
+  list-style: none;
+}
+.content > li{
+  margin-bottom: 10px;
+}
+.written{
+  margin-top: 40px;
+}
+.besnik2{
+  margin-left: 35px;
+}

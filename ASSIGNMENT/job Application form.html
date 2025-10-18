@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=FF, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body class="body">
+     <div class="div">
+       <Form method="post">
+        <h2 class="head">Job Application Form</h2>
+
+        <!-- full name -->
+         <label for="full name" class="fullname">Full Name:</label>
+         <input type="text" id="fullname" placeholder="First,Middle, Last" required class="fullname-input">
+         <br><br>
+
+         <!-- email address -->
+         <label for="Email">Email:</label>
+         <input type="text" id="email" placeholder="Email" required>
+         <br><br>
+
+         <!-- phone number -->
+          <label for="phone">Phone Number:</label>
+         <input type="number" id="phone number" placeholder="Phone Number" required>
+         <br><br>
+         
+          <!-- gendr -->
+          <label for="">Gender:</label><br>
+         <label><input type="radio" name="gender" id="male">Male</label>
+         <label><input type="radio" name="gender" id="female">Female</label>
+         <label><input type="radio" name="gender" id="perfer not to say">Prefer not to say</label>
+         <br><br>
+         <!-- resume -->
+         <label for="resume">Upload Resume (PDF, DOC, DOCX)</label>
+         <input type="file" accept=".pdf, .doc " id="resume">
+         <br><br>
+         <!--Job position  -->
+          <label for="job_position">Job Position:</label>
+         <select value="job_position" name="" required>
+         <option value="">-- Select Level --</option>
+         <option value="software_engineer">Software Engineer</option>
+         <option value="data_scientists">Data Scientists</option>
+         <option value="systems_analysts">Systems Analysts</option>
+           </select>
+          <br><br>  
+          <!-- Add available data  -->
+           <label for="available">When are you available to start:</label>
+            <input type="date" name="" id="available">
+           <br><br> 
+             <!--reason  -->
+         <label for="Describe">Describe your experience: </label><br>
+         <textarea id="Describe" name="" rows="4" placeholder="Write a short reason..." optional></textarea>
+         <br><br>
+          <!--newslatter  -->
+          <input type="checkbox" id="checkbox" optional>
+          <label for="Email">Subscribe to Newslatter:</label>
+          <br><br>
+          <!--terms and condition  -->
+          <input type="checkbox" id="agree" required>
+          <label for="agree">Agree to terms and condition:</label>
+         <br><br>
+         <!-- submmit   -->
+          <button>Submit</button>
+    </Form>
+     </div>
+
+   
+</body>
+</html>

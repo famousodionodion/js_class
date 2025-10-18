@@ -1,0 +1,249 @@
+.frame{
+  width: 300px;
+  height: 300px;
+  background-color: burlywood;
+
+  /* internal space */
+  padding: 20px ;
+
+  /*external space  */
+  margin: auto;
+
+  /* border styling */
+border: 3px;
+border-style: solid;
+border-color: red;
+
+/* border curve */
+border-radius: 10px;
+}
+
+.card{
+  width: 1000px;
+  height: 500px;
+  border: 2px solid green;
+
+}
+/* color - at least there are four ways/method of writing colors in css namely
+(1) predefined color name: that is using the name of the color already defined e.g: red, blue, green etc.
+
+(2) RGB function: using the Red Green Blue functon, one can mix these primary colors at a proportion to generate a new color. The color value ranges from 0-255 like so: rgb(30, 80, 10) rgb(0, 0, 0), rgb(255, 255, 255)
+
+(3) Hexadecimal color code: this type of colors are generated using numbers (0-255) and/or alphabet (a -f)  or the mixture of both (alpha-numeric) where the digit or character should either be 3 or 6 in numbers e.g #000 #ab3 #asd234
+
+(4) RGBA function: this is similar to the rgb function with an additin of alpha/appearance number ranges from 0 - 1 where 0 is transparent and 1 is opaque.
+*/
+
+/* table styling */ 
+  .mytable, th, td {
+  border: 2px solid rgb(60, 60, 60);
+  width: 400px;
+  border-collapse: collapse;
+  text-align: center;
+  caption-side: bottom;
+}
+
+/*Lesom  */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.profile-card{
+  width: 400px;
+  background-color: rgb(52, 50, 50);
+  padding: 20px;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+.bio{
+  text-align: center;
+}
+
+.bio > img{
+  width: 80px;
+  height: 80px;
+  border-radius: 100%;
+  margin-top: 20px;
+}
+.bio > h4 {
+  color: lime;
+  margin: 5px 0 20px;
+}
+.social > a {
+  text-align: center;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  letter-spacing: 1px;
+  display: block;
+  text-decoration: none;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.bio > h1 {
+  color: white;
+}
+.bio > q {
+  margin: 40px;
+  color: white;
+}
+
+/*******************
+  lesson 9: THU 25/9/2025
+*******************/
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: burlywood;
+}
+
+.container {
+  width: 100%;
+  height: 400px;
+  border: 2px solid red;
+
+  display: flex;
+  flex-direction: row-reverse;      /* change direction*/
+  justify-content: space-evenly;        /* horizontal movement*/
+  align-items: center;              /*vertical movement*/
+  gap: 30px;
+}
+
+
+
+/* grid */
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 100px;
+  gap: 30px;
+  border: 2px solid red;
+}
+
+
+
+/* flex practice */
+
+.another {
+  display: flex;
+  width: 600px;
+  margin: 50px auto;
+  gap: 20px;
+  background-color: gray;
+  border-radius: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.left-card {
+  text-transform: capitalize;
+  padding: 20px;
+  background-image: linear-gradient(#7c46b3, #5e26e2 );
+  border-radius: 20px;
+  text-align: center;
+  width: 50%;
+  color: white;
+}
+
+.circle {
+  margin: 20px auto;
+  background-image: linear-gradient(#7322c5, #5e26e2 );
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle > h1 {
+  font-size: 90px;
+}
+
+.left-card > .text > p {
+  margin-top: 20px;
+  background-color: transparent;
+  color: gainsboro;
+}
+
+
+/* right */
+.right-card {
+  width: 50%;
+  padding: 20px;
+}
+
+
+.subject-item {
+  display: flex;
+  background-color: coral;
+  align-items: center;
+  padding: 8px;
+  border-radius: 10px;
+  width: 100%;
+  margin-top: 30px;
+  justify-content: space-between;
+}
+
+
+.right-card > button {
+  padding: 10px;
+  margin-top: 20px;
+  border: transparent;
+  border-radius: 20px;
+  width: 100%;
+  background-color: darkblue;
+  color: white;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+/* lesson 10 */
+.block {
+  width: 400px;
+  height: 200px;
+  background-color: aqua;
+}
+
+/* mobile screen size */
+@media (width < 767px) {
+  .block {
+    background-color: red;
+  }
+}
+/* tablet screen size */
+@media (width >= 768px) and (width < 1024px) {
+  .block {
+    display: none ;
+    background-color: green;
+  }
+
+}
+
+/* practice */
+.myNav {
+  background-color: #715f89;
+  display: flex;
+  justify-content: space-between;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 50px;
+  list-style-type: none;
+
+}
+
+.tablet-nav {
+  display: none;
+}
+ @media (width < 1024px) {
+  .desktop-nav { 
+    display: none;
+  }
+ }
+ .tablet-nav {
+  display: flex;
+ }

@@ -1,0 +1,57 @@
+   body {
+      background: #f6f6df;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+    .div1 {
+      width: 700px;
+      background: #fff;
+      margin: 30px auto;
+      border-radius: 12px;
+      padding: 20px 30px;
+    }
+    .img1 {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 22px;
+      color: #722f2f;
+      margin-top: 25px;
+    }
+    p {
+      margin-bottom: 15px;
+    }
+    .prep-time {
+      background: #f8edf9;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    ul {
+      margin: 10px 0 20px 20px;
+    }
+    ol {
+      margin: 10px 0 20px 20px;
+    }
+    .nutrition-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    .nutrition-table td {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    .nutrition-table td:last-child {
+      font-weight: bold;
+      color: #722f2f;
+    }
+  

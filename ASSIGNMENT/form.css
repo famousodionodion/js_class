@@ -1,0 +1,16 @@
+.body{
+  background-color: blueviolet;
+  
+}
+.div{
+  width: 350px;
+  background-color: aquamarine;
+  margin: 25px 50%;
+  padding: 25px;
+  text-align: center;
+  border-radius: 25px;
+}
+
+.fullname-input{
+  margin-left: 10px;
+}

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>How to design a website </h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+    <p>welcome to school</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, perferendis neque. Nihil voluptate ex dolores
+        delectus, quam numquam id. Hic amet corrupti quam quisquam ullam corporis aut totam tempora accusantium.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, magnam!</p>
+    <!--  -->
+    <!-- list ol ; orderd list -->
+    <ol type="I">
+        <li> red </li>
+        <li> car </li>
+        <li> apple</li>
+        <li> house</li>
+
+    </ol>
+    <!-- ul is un orderd list -->
+    <ul>
+        <li> goat</li>
+        <li> cow</li>
+        <li> milk</li>
+        <li> cloth</li>
+
+    </ul>
+
+
+    s
+    <!-- formating tag -->
+    <b>talic</b>
+    <b>talic</b>
+    <u> Underlin Bold</u>
+    <i> Ie</i>
+    <s> cancelled</s>
+    <sup> superscript</sup>
+    <sub> subscript</sub>
+    <center> centered text</center>
+
+    <h2>45 <sup> 0</sup>c</h2>
+    <h1>35 <sub> 10</sub></h1>
+    <h3> buy $2500 <s> $3000</s></h3>
+
+    <!-- entities ways to generate sysboms -->
+    <h2>&dollar; &euro; &times; </h2>
+    <!-- inline element inline element will continue on the same line -->
+    <!-- inline element can also comes in plane -->
+    <span> an inline element</span>
+    <!-- block element will always start on a new line -->
+    <div> block element</div>
+    <section> block element</section>
+
+
+
+    <!-- lesson 3: wed 13/08/2025 -->
+
+    <!-- image -->
+    <img src="image/thumbnail-2.webp" alt="image" width="500px">
+
+    <!-- video -->
+    <video width="300px" src=".video-file/music-video.mp4" controls autoplay poster="image/thumbnail-2.webp"></video>
+
+      <!-- audio -->
+       <audio src="audio/Chella-My-Darling-New-Song-(TrendyBeatz.com).mp3" controls>music</audio>
+
+
+    <br><br><br><br>
+
+    <!-- table - how to structure a table using html -->
+    <table border="1">
+        <thead>
+            <tr>
+                <th>S/N</th>
+                <th>Name</th>
+                <th>Gender</th>
+            </tr>
+        </thead>
+        <tr>
+            <td>01</td>
+            <td>JOHN</td>
+            <td>MALE</td>
+        </tr>
+        <tr>
+            <td>02</td>
+            <td>SARAH</td>
+            <td>FEMALE</td>
+        </tr>
+        <tbody>
+
+        </tbody>
+    </table>
+    <br><br><br><br>
+    <!-- less0n 4:thu 14/08/2025 -->
+
+    <!-- example 2 -->
+    <table border="1">
+        <caption><u>SS1 Class Results</u></caption>
+
+
+        <thead>
+            <tr>
+                <th colspan="2">Name/Class</th>
+                <!-- <th>Class</th> -->
+                <th>Score</th>
+                <th>Promoted</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>John Doe</td>
+                <td>SS1</td>
+                <td>80</td>
+                <td rowspan="2">Yes</td>
+            </tr>
+
+            <tr>
+                <td>Serah Doe</td>
+                <td>SS1</td>
+                <td>85</td>
+                <!-- <td>Yes</td> -->
+            </tr>
+            <tr>
+                <td>James Khan</td>
+                <td>SS1</td>
+                <td>45</td>
+                <td>NO</td>
+            </tr>
+        </tbody>
+    </table>
+    <br><br><br><br>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">Language and Framworks</th>
+                <!-- <th>Framworks</th> -->
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Python</td>
+                <td>Django</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Javascript</td>
+                <td>React.js</td>
+            </tr>
+            <tr>
+                <!-- <td>Javascript</td> -->
+                <td>Vue.js</td>
+            </tr>
+            <tr>
+                <td>Ruby</td>
+                <td>Rudy on Rails</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br><br><br><br>
+
+    
+     <form action="">
+        <label for="Full name">Name:</label>
+       <input type="text" name="uer_name" id="full name" required placeholder="Full name"    autocomplete="additional-name" value="">
+        <br><br>
+
+        <label for="Email">Email:</label>
+        <input type="text" name="Email" id="email" required placeholder="email" value=""> 
+        <br><br>
+
+        <label for="contact">Contact:</label>
+        <input type="number" name="" id="contact" required placeholder="+234" value="">
+        <br><br>
+
+        <label for="Subject">Subject</label> 
+        <br>
+      
+       <input type="checkbox" name="" id="Math">
+       <label for="math">Mathematics</label>
+        <br>
+         
+        <input type="checkbox" name="" id="eng">
+        <label for="math">English</label>
+        <br>
+ 
+        <input type="checkbox" name="" id="phy">
+        <label for="math">Physics</label>
+        <br><br>
+
+        <label for="">Gender</label>
+        <input type="radio" name="use_gender" id="F">
+        <label for="M">Female</label>
+
+         <input type="radio" name="use_gender" id="M">
+        <label for="M">Male</label>
+
+         <input type="radio" name="use_gender" id="none">
+        <label for="n">None</label>
+        <br><br>
+        <!-- feedback section -->
+        <label for="comment">Comment:</label><br>
+        <textarea name="" id="comment" cols="20" rows="4"></textarea>
+      <br><br><br>
+      <!-- lesson 3: wed 17/09/2025 -->
+       <!-- select section -->
+        <label for="lang">Language:</label>
+        <select name="" id="lang">
+        <option value="En">English</option>
+        <option value="Ar">Arabic</option>
+        <option value="Sp">Spanish</option>
+       </select>
+         <br><br><br>
+         <!-- terms and con. -->
+          <input type="checkbox" name="" id="condition" required>
+          <label for="condition">Agree to our terms and condition</label>
+        <br><br><br>
+               <button>submit</button>
+        
+
+     </form>
+     <br><br><br>
+     <!-- anchor -->
+      <!-- popularly known as a link is a tag that help to navigatee users from one point/page/file to another. it has a compulsory attribute named hyper-reference (href) where the destination address is written.   -->
+      
+      <!-- website -->
+     <a href="https://google.com" target="_blank">click here</a>
+     <br>
+
+     <!-- local page -->
+      <a href="./ASSIGNMENT/assignment.html" >see first assignment here</a>
+      <br>
+
+      <a href="#top">⬆️</a>
+      <br>
+
+      <!-- email contact -->
+       <a href="mailto:famousodion@gmail.com">write to our developer</a>
+       <br>
+
+       <!-- tel -->
+        <a href="tel:+08175202644">Speak to our agent</a>
+        <br>
+
+        <!-- abbreviation tag -->
+         <abbr title="Akhabue Odion Famous">AOF</abbr>
+
+
+
+     <br><br><br><br>
+       
+       <table border="1" width="300px" style="text-align: center;">
+    <thead>
+      <tr>
+        <th><u>ID</u></th>
+        <th><u>Name</u></th>
+        <th><u>Subject</u></th>
+        <th><u>Mark</u></th>
+      </tr>
+      
+    </thead>
+    <tbody>
+        <tr>
+        <td rowspan="3">1</td>
+        <td rowspan="3">David</td>
+        <td>Maths</td>
+        <td>80</td>
+
+      </tr>
+      <tr>
+        <td>Physics</td>
+        <td>90</td>
+      </tr>
+      <tr>
+        <td>Computers</td>
+        <td>70</td>
+      </tr>
+
+      <tr>
+        <td rowspan="3">2</td>
+        <td rowspan="3">Alex</td>
+        <td>Maths</td>
+        <td>80</td>
+      </tr>
+      <tr>
+        <td>Physics</td>
+        <td>70</td>
+      </tr>
+      <tr>
+        <td>Computers</td>
+        <td>90</td>
+      </tr>
+    </tbody>
+  </table>
+
+     <br><br><br><br>
+      <!-- lesson 5: fri 19/09/2025 -->
+       <!-- other useful HTKM tags, revision, intro to css
+        *other popular html tag*
+        article     ==> used for holding/writting article
+        section tag ==> used for sectioning, creating partion
+        header tag  ==> used for holding content meant to be at the top of the page
+        footer tag  ==> used for holding content meant to be at the botton of the page
+        main tag    ==> used for holding the actual content of the the website
+        nav tag     ==> used for holding navigation content in the header or footer tag
+        div tag     ==> a block level element used mainly for styling
+        span tag    ==> an inline element used mainly for styling
+        address tag ==> used for holding address contents.
+        button tag  ==> for clickable text -->
+
+        <!-- html tag cool stuff -->
+         <!-- 1 modal -->
+          <button popovertarget="me">show</button>
+          <div popover id="me">hello world</div>
+
+          <!-- 2 drop down -->
+           <details>
+            <summary>drop down</summary>
+                <ul>
+                    <li>item 1</li>
+                    <li>item 2</li>
+                    <li>item 3</li>
+                </ul>
+            </details>
+           
+            <!-- introduction to CSS
+             cascading style sheet (CSS) is a language used for styling elements with three different methods namely: (1) inline method (2) internal method (3) external method. in css you select the elment to styke then you state the property to change and the value to chage to in a block {} whih forms a style declaration.
+
+             Inline method: this is done using the style attribute on the exact element you want to style. e.g < p style="color: red"> this is a text</p>.
+
+             Internal method: this type of stying is done inside the head tag of your html using the style tag <style> style declaration here </style>.
+
+             External method; this is done on a seperate file with a .css extension then connect to the html file in the head tag using the link tag
+
+             **example of css style declaration/rule
+             selector {
+                 property: value;
+                
+             }
+            
+             *id selector*
+             use #
+
+             *class selector
+             use .
+
+             *child selector
+             use ul > .first.
+
+
+
+            -->
+             <br><br><br><br>
+
+             <!-- lesson 6: Mon 22/09/2025 -->
+              <!-- css -->
+
+            <div class="frame">
+            
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum repellat itaque praesentium ab iste natus doloribus quos animi, quibusdam repellendus eveniet mollitia officia delectus eum voluptates quis aut ipsum explicabo!
+               
+            </div> <br><br><br><br><br>
+
+           <!-- lesson 7: css continuation -->
+
+           <div class="card"><p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non nulla accusamus magnam fugit, dignissimos illum vel commodi harum assumenda sed minima dolorem dolor quia nisi. Dolorum perferendis neque doloremque distinctio?</p> </div>
+
+           <br><br><br>
+           <!--  table -->
+
+        
+     
+     
+  <table class="mytable">
+    <caption><h3>Student Marks Data</h3></caption>
+    <thead>
+      <tr>
+        <th><u>ID</u></th>
+        <th><u>Name</u></th>
+        <th><u>Subject</u></th>
+        <th><u>Mark</u></th>
+      </tr>
+      
+    </thead>
+    <tbody>
+        <tr>
+        <td rowspan="3">1</td>
+        <td rowspan="3">David</td>
+        <td>Maths</td>
+        <td>80</td>
+
+      </tr>
+      <tr>
+        <td>Physics</td>
+        <td>90</td>
+      </tr>
+      <tr>
+        <td>Computers</td>
+        <td>70</td>
+      </tr>
+
+      <tr>
+        <td rowspan="3">2</td>
+        <td rowspan="3">Alex</td>
+        <td>Maths</td>
+        <td>80</td>
+      </tr>
+      <tr>
+        <td>Physics</td>
+        <td>70</td>
+      </tr>
+      <tr>
+        <td>Computers</td>
+        <td>90</td>
+      </tr>
+    </tbody>
+  </table>
+        
+    <br><br><br><br>
+    <!-- 24th wednesday, 2025 -->
+
+    <div class="profile-card">
+     <div class="bio">
+       <img src="image/thumbnail-2.webp" alt="">
+       <h1>Jessica Randall</h1>
+       <h4 >London, United Kingdom</h4>
+       <q>Front-end developer and avid reader.</q>
+      </div>
+
+       
+
+
+     <div class="social">
+     <a href="">Githud</a>
+     <a href="">Frontend</a> 
+     <a href="">Linkedin</a>
+     <a href="">Twitter</a>
+     <a href="">Instagram</a>
+    </div>
+
+    </div>
+    
+    <br><br><br><br>
+    <!-- position: we have 5 ways of placing element in htlm namely: 
+     (1) static:This is the normal flow of elements by default
+     (2) sticky: This is done by making an element stick to the screen at a particular point when scrolled to the point.
+     (3) fixed: this is placing an element on the screen fixed regardless if the user scroll or not
+     RELATIVE AND ABSOLUTE: is in two values works in pair, they are used to position element at any point on a given element.  
+     -->
+
+     <br><br><br><br>
+     <div class="pos sticky">
+      <a href="">link1</a><a href="">link2</a><a href="">link3</a>
+     </div>
+<br><br><br><br><br><br>
+
+<!-- 
+    ***************
+    LESSON 9: Thu 25/09/20225
+    ***************
+    -->
+    <!--flex Layout -->
+    <section class="container">
+        <div class="box">box1</div>
+        <div class="box">box2</div>
+        <div class="box">box3</div>
+    </section>
+
+
+    <!--grid Layout -->
+    <section class="wrapper">
+        <span class="box">box1</span>
+        <span class="box">box2</span>
+        <span class="box">box3</span>
+        <span class="box">box4</span>
+        <span class="box">box5</span>
+        <span class="box">box6</span>
+    </section>
+      <br><br><br><br><br><br>
+       
+      
+      <!-- flex practice -->
+
+      <div class="another">
+
+        <!-- left -->
+        <div class="left-card">
+            <h2>your result</h2>
+
+            <div class="circle">
+                <h1>76</h1>
+                <span>of 100</span>
+            </div>
+
+            <div class="text">
+                <h2>Great</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa vero.</p>
+            </div>
+        </div>
+
+        <!-- right -->
+        <div class="right-card">
+            <h2>Summary</h2>
+
+            <div class="subjects">
+
+                <!-- first item -->
+                <div class="subject-item" >
+                    <div>
+                        <i>💪</i>
+                        <span>Reaction</span>
+                    </div>
+
+                    <span><strong>80</strong> / 100</span>
+                </div>
+
+                
+                <!-- second item -->
+                <div class="subject-item" style="background-color: aqua;">
+                    <div>
+                        <i>🧠</i>
+                        <span>Memory</span>
+                    </div>
+
+                    <span><strong>80</strong> / 100</span>
+                </div>
+
+                <!-- third item -->
+                <div class="subject-item" style="background-color: chartreuse;">
+                    <div>
+                        <i>☯</i>
+                        <span>Verbal</span>
+                    </div>
+
+                    <span><strong>80</strong> / 100</span>
+                </div>
+
+                <!-- fouth item -->
+                <div class="subject-item">
+                    <div>
+                        <i>💪</i>
+                        <span>Reaction</span>
+                    </div>
+
+                    <span><strong>80</strong> / 100</span>
+                </div>
+               </div>
+                 <button>Continue</button>
+        </div>
+     <br><br><br><br><br><br><br>
+     <br><br><br><br><br><br><br>
+       
+      
+     
+     
+  
+</body>
+
+
+
+</html>
